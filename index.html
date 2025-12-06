@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogIn Page</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Linking RemixIcons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+    <div class="login-form">
+        <img src="images/Lichika anochichan.jpg" alt="login image" class="login-image">
+
+        <form action="" class="page-content">
+            <h1 class="title">Login</h1>
+
+            <div class="login-content">
+                <div class="login-box">
+                    <i class="ri-user-line login-icon"></i>
+
+                    <div class="login-box-input">
+                        <input type="email" required  class="login-input" placeholder=" ">
+
+                        <label for="" class="login-label">Email</label>
+                    </div>
+                </div>
+
+                <div class="login-box">
+                    <i class="ri-lock-2-line login-icon"></i>
+
+                    <div class="login-box-input">
+                        <input type="password" required  class="login-input" id="login-pass" placeholder=" ">
+
+                        <label for="" class="login-label">Password</label>
+                        <i class="ri-eye-off-line login-eye" id="login-eye"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="login-check">
+                <div class="login-check-group">
+                    <input type="checkbox" class="login-check-input">
+                    <label for="" class="login-check-label">Remember me</label>
+                </div>
+
+                <a href="#" class="login-forgot">Forgot Password?</a>
+            </div>
+
+            <button class="login-button">Login</button>
+
+            <p class="login-register">
+                Don't have an account? <a href="#">Register</a>
+            </p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

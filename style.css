@@ -1,0 +1,228 @@
+/* Importng google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap');
+
+:root {
+    /* Colors */
+    --white-color: hsl(0, 0%, 100%);
+    --black-color: hsl(0, 0%, 0%);
+
+    /* Fonts */
+    --body-font: "Poppins", sans-serif;
+    --font-size-l: 1.75rem;
+    --font-size-n: 1rem;
+    --font-size-s: 0.813rem;
+    --font-medium: 500;
+}
+
+/* Base */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+body,
+input,
+button {
+    font-size: var(--font-size-n);
+    font-family: var(--body-font);
+}
+
+body {
+    color: var(--white-color);
+}
+
+input,
+button {
+    border: none;
+    outline: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+/* Login */
+
+.login-form {
+    position: relative;
+    height: 100vh;
+    display: grid;
+    align-items: center;
+}
+
+.login-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.page-content {
+    position: relative;
+    background-color: hsla(0, 0%, 10%, .1);
+    border: 2px solid var(--white-color);
+    margin-inline: 1.5rem;
+    padding: 2.5rem 1rem;
+    border-radius: 1rem;
+    backdrop-filter: blur(8px);
+}
+
+.title {
+    text-align: center;
+    font-size: var(--font-size-l);
+    font-weight: var(--font-medium);
+    margin-bottom: 2rem;
+}
+
+.login-content,
+.login-box {
+    display: grid;
+}
+
+.login-content {
+    row-gap: 1.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.login-box {
+    grid-template-columns: max-content 1fr;
+    align-items: center;
+    column-gap: .75rem;
+    border-bottom: 2px solid var(--white-color);
+}
+
+.login-icon,
+.login-eye {
+    font-size: 1.25rem;
+}
+
+.login-input {
+    width: 100%;
+    padding-block: 0.8rem;
+    background: none;
+    color: var(--white-color);
+    position: relative;
+    z-index: 1;
+}
+
+.login-box-input {
+    position: relative;
+}
+
+.login-label {
+    position: absolute;
+    left: 0;
+    top: 13px;
+    font-weight: var(--font-medium);
+    transition: top 0.3s, font-size 0.3s;
+}
+
+.login-eye{
+    position: absolute;
+    right: 0;
+    top: 18px;
+    z-index: 10;
+    cursor: pointer;
+}
+
+.login-box:nth-child(2) input {
+    padding-right: 1.8rem;
+}
+
+.login-check,
+.login-check {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.login-check {
+    margin-bottom: 1.5rem;
+}
+
+.login-check-label,
+.login-forgot,
+.login-register {
+    font-size: var(--font-size-s);
+}
+
+.logini-check-group {
+    column-gap: 0.5rem;
+}
+.login-check-input {
+    width: 16px;
+    height: 16px;
+}
+
+.login-forgot {
+    color: var(--white-color);
+}
+
+.login-forgot:hover {
+    text-decoration: underline;
+}
+
+.login-button {
+    width: 100%;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-bottom: 2rem;
+}
+
+.login-button:hover {
+    background-color: transparent;
+    color: var(--white-color);
+    border: 2px solid var(--white-color);
+    font-size: var(--font-size-n);
+}
+
+.login-register {
+    text-align: center;
+}
+
+.login-register a {
+    color: var(--white-color);
+}
+
+.login-register a:hover {
+    text-decoration: underline;
+}
+
+/* Input Focus On Labels */
+.login-input:focus + .login-label {
+    top: -12px;
+    font-size: var(--font-size-s);
+}
+
+/* Input Focus Sticky Top Label  */
+.login-input:not(:placeholder-shown).login-input:not(:focus) + .login-label {
+    top: -12px;
+    font-size: var(--font-size-s);
+}
+
+/* Responsive Design */
+@media screen and (min-width: 576px)  {
+    .login-form {
+        justify-content: center;
+    }
+
+    .page-content {
+        width: 432px;
+        padding: 4rem 3rem 3.5rem;
+        border-radius: 1.5rem;
+    }
+
+    .title {
+        font-size: var(--font-size-l);
+    }
+}
